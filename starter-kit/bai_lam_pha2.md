@@ -4,8 +4,8 @@
 - **Họ tên: Nguyễn Công Trường**
 - **Lớp: CNTT4**
 - **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): Claude**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng: https://claude.ai/share/774fe605-4aaf-4eda-90c5-dededa55cd9b**
 
 ## 4.6. Máy rời hàng chờ
 
